@@ -1,0 +1,8 @@
+{
+  "name": "SWIFTLY",
+  "description": "Premium delivery partner application for managing orders, live routes, performance, and real-time earnings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

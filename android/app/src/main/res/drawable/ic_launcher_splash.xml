@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep charcoal rounded emblem container centered in Android 12+ splash mask -->
+    <path
+        android:fillColor="#171717"
+        android:pathData="M36,24 L72,24 A12,12 0 0,1 84,36 L84,72 A12,12 0 0,1 72,84 L36,84 A12,12 0 0,1 24,72 L24,36 A12,12 0 0,1 36,24 Z" />
+
+    <!-- SWIFTLY orange S-curve route trace -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38,63.33 C44,63.33 46,44.67 54,44.67 C62,44.67 60.67,58 70,44.67"
+        android:strokeColor="#FF6B35"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.3" />
+
+    <!-- Pickup origin dot -->
+    <path
+        android:fillColor="#20B879"
+        android:pathData="M34,63.33 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+    <!-- Destination pin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65.8,44.67 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0"
+        android:strokeColor="#FF6B35"
+        android:strokeWidth="2.6" />
+</vector>
